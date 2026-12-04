@@ -16,6 +16,6 @@ Slug: machine_translation/schedule_26_27
 | 09   | 27 Nov 2025     | MT, MBR                | 🤔 **main papers:** <br>[Struct MBR](https://aclanthology.org/2025.emnlp-main.1616/)<br>[QE](https://aclanthology.org/2025.acl-long.149/)<br>[Linear MBR](https://aclanthology.org/2024.acl-short.71/) |
 | 10   | 4 Dec 2025      | Translationese                           | [🤔 **main paper 1**](https://aclanthology.org/P17-1049/) [🤔 **main paper 2**](https://aclanthology.org/2025.acl-long.630/)<br>additional **important** readings:<br> [T-Index](https://aclanthology.org/2025.emnlp-main.633/)  | |
 | 11   | 11 Dec 2025     |  Compression |  🤔**main papers:** [one](https://aclanthology.org/2026.wmt-main.52/) <br> +top-2 system papers  | |
-| 12   | 18 Dec 2025     |  Terminology     |     🤔**main papers:** [one](https://aclanthology.org/2026.wmt-main.51/)  <br> +top-2 system papers       |  |
+| 12   | 18 Dec 2025     |  Alignment     |     🤔**main paper:** [one](https://arxiv.org/abs/2608.21023)  <br> + ask sergiu what is the additional task       |  |
 | 13   | 15 Jan 2026     |  Video Subtitles    | 🤔**main papers:** [one](https://aclanthology.org/2026.wmt-main.58/) <br> +top-2 system papers  <br>  [two](https://aclanthology.org/2024.emnlp-main.214/)          | |
 | 14   | 22 Jan 2026     | Projects                                 |            | |
