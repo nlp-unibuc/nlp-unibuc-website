@@ -75,7 +75,7 @@ The main scientific contributions of this project consist of releasing modern re
 - [Readability Data](https://github.com/senisioi/repository/releases/download/repo/date_readability.zip)
 - [Lexical Complexity Prediction Demo](https://solaris.taild9038e.ts.net/)
 - [Lexical Simplification Demo](http://nlp.hypha.ro:8000/)
-- [Readability Demo](projects/instread.html)
+- [Readability Demo](readability.html)
 
 
 # Project Objectives for 2025 (Stage 1)
