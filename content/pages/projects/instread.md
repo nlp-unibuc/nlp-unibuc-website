@@ -36,37 +36,37 @@ The main scientific contributions of this project consist of releasing modern re
 - Constantin Vasile, PhD, Faculty of Psychology and Educational Studies
 
 
-### Students and Research Assistants
-- Oleksandra Kuvshynova, PhD
+### Students, Research Assistants
+- Oleksandra Kuvshynova, PhD student
 - Mircea Marin, MSc
-- Rareș Roșcan, MSc
-- Gabriel Ștefan, MSc
-- Ioana Grigore, MSc
-- Popa Radu Ștefan, BSc
-- Alexandru Cojoacă, BSc
-- Bianca Gabriela Roman, MSc
-- Robert Moroșanu, MSc
-- Ana Tănasă, MSc
-- Luca Dinu, MSc
-- Luca Cuclea, MSc
-- Ștefan Militaru, MSc
-- Mădălin Ungureanu, MSc
-- Călin Axinte, MSc
-- Alex Morariu, MSc
-- Ionuț Mocanu, MSc
-- Alexandru Bogdan Gheorghe, MSc
+- Rareș Roșcan, MSc student
+- Gabriel Ștefan, MSc student
+- Ioana Grigore, MSc student
+- Popa Radu Ștefan, BSc student
+- Alexandru Cojoacă, BSc student
+- Bianca Gabriela Roman, MSc student
+- Robert Moroșanu, MSc student
+- Ana Tănasă, MSc student
+- Luca Dinu, MSc student
+- Luca Cuclea, MSc student
+- Ștefan Militaru, MSc student
+- Mădălin Ungureanu, MSc student
+- Călin Axinte, MSc student
+- Alex Morariu, MSc student
+- Ionuț Mocanu, MSc student
+- Alexandru Bogdan Gheorghe, MSc student
 - Laurențiu Ghețoiu, MSc
 - Ahmad Wali, MSc
-- Rareș Cocoșilă, MSc
-- Anamaria Hodivoianu, MSc
-- Rareș Păpușoi, MSc
+- Rareș Cocoșilă, MSc student
+- Anamaria Hodivoianu, MSc student
+- Rareș Păpușoi, MSc student
 - Petru Theodor Cristea, MSc
-- Fabian Anghel, MSc
-- Mihai Grigore, MSc
-- Anastasia Ștefănescu, MSc
+- Fabian Anghel, MSc student
+- Mihai Grigore, MSc student
+- Anastasia Ștefănescu, MSc student
 - Jany Gabriel Ispas, MSc
-- Teodora Ioana Nae, BSc
-- Teodor-Filip Leahu, BSc
+- Teodora Ioana Nae, MSc student
+- Teodor-Filip Leahu, BSc student
 
 
 
